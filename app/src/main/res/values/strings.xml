@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">My Period Calendar</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_log_period">Log Period</string>
+    <string name="action_mark_start">Mark period start</string>
+    <string name="action_remove_start">Remove period start</string>
+    <string name="action_edit_entry">Edit details</string>
+    <string name="action_today">Today</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_clear_all">Clear all saved dates</string>
+    <string name="action_prev_month">Previous month</string>
+    <string name="action_next_month">Next month</string>
+    <string name="hero_welcome_title">Track your rhythm privately</string>
+    <string name="hero_welcome_body">Tap any day on the calendar or log your first period day to see your next estimated date and cycle trends.</string>
+    <string name="hero_next_estimated">Next estimated period</string>
+    <string name="legend_start">Start</string>
+    <string name="legend_period">Period</string>
+    <string name="legend_estimated">Estimated</string>
+    <string name="legend_today">Today</string>
+    <string name="analytics_title">Cycle Analytics</string>
+    <string name="analytics_subtitle">Calculated privately from your saved history</string>
+    <string name="history_title">Period History</string>
+    <string name="history_subtitle">Every logged start date is stored locally on your device</string>
+    <string name="settings_title">Cycle Settings</string>
+    <string name="settings_subtitle">Defaults used for predictions when starting out</string>
+    <string name="cd_welcome_illustration">Calm botanical crescent illustration</string>
+    <string name="cd_decrease">Decrease</string>
+    <string name="cd_increase">Increase</string>
+    <string name="greeting_creator">Hello, I am Sneha</string>
+    <string name="greeting_creator_note">I made this app for those women to remember their menstruation dates.</string>
+</resources>

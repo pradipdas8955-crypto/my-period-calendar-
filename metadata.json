@@ -1,0 +1,6 @@
+{
+  "name": "My Period Calendar",
+  "description": "A private, on-device period calendar with cycle predictions, history tracking, and a cycle analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
